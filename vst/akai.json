@@ -1,0 +1,5 @@
+{
+  "shortName": "Punch",
+  "knobs": [{"key": "attack", "label": "Attack"}, {"key": "sustain", "label": "Sustain"}, {"key": "mix", "label": "Mix"}],
+  "shiftKnobs": [{"key": "preset_pick", "label": "Preset"}, {"key": "speed", "label": "Speed"}, {"key": "output", "label": "Output"}]
+}

@@ -2,7 +2,7 @@
  "name": "PotentialPunch",
  "vendor": "PotentialBreaks",
  "uid": "PbPu",
- "version": 1700,
+ "version": 1800,
  "so": "potentialpunch.so",
  "params": "params.json",
  "layout": "layout.conf",
